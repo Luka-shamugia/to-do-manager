@@ -1,0 +1,57 @@
+/* აქ დაწერე შენი სტილები */
+/* მინიშნება: გამოიყენე .completed კლასი შესრულებული დავალებებისთვის */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  padding-left: 100px;
+  padding-top: 50px;
+  /* დაასრულე... */
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    width: 400px;
+    border: 1px solid #525050;
+}
+
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+#clearBtn{
+    background-color: rgb(44, 44, 44);
+    color: white;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    width: 140px;
+    height: 40px;
+}
+#clearBtn:hover{
+    transform: scale(95%);
+}
